@@ -1,0 +1,276 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Red Hat Display", sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    z-index: 2;
+}
+
+header img{
+    margin-left: 70px;
+}
+.link {
+    color: black;
+    font-size: 22px;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.link:hover {
+    color: rgb(180, 1, 1);
+}
+
+#home {
+    display: flex;
+    margin-bottom: 150px;
+    margin-top: 50px;
+}
+
+.hsection {
+    width: 50%;
+    height: 500px;
+}
+
+#htext {
+    margin: 200px 50px;
+}
+
+#dnld {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 10%;
+    text-decoration: none;
+}
+
+#fname {
+    font-size: 56px;
+    font-family: "Satisfy", cursive;
+}
+
+#lname {
+    color: rgb(175, 0, 0);
+    font-family: "Satisfy", cursive;
+}
+
+#pname {
+    font-size: 20px;
+    font-family: "Red Hat Display", sans-serif;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 5px;
+    line-height: 1.6;
+}
+
+#img {
+    position: relative;
+}
+
+.himg {
+    width: 80%;
+    margin-top: 60px;
+    margin-left: 100px;
+    transition: transform .5s ease;
+}
+
+.himg:hover {
+    transform: translateX(-30px);
+}
+
+.about {
+    text-align: center;
+    padding-top: 60px;
+    margin-bottom: 20px;
+}
+
+.main {
+    font-family: "Satisfy";
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.sub {
+    font-family: "Satisfy";
+    font-size: 45px;
+    font-weight: 600;
+    color: green;
+}
+
+#acontent {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 50px;
+    padding: 0 60px;
+}
+
+#aimg img {
+    width: 400px;
+    border-radius: 10px;
+    border: none;
+}
+
+#atext p {
+    font-size: 20px;
+    font-family: "Red Hat Display", sans-serif;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 5px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+#info {
+    margin-top: 20px;
+
+}
+
+#info span {
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+.infobox {
+    margin: 4px 0px;
+
+}
+
+#scontent {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 40px;
+    align-items: center;
+    gap: 140px;
+}
+
+.bar {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 18px 0px;
+}
+
+.bbar {
+    height: .6rem;
+    width: 100%;
+    background-color: black;
+    border-radius: .5rem;
+    position: absolute;
+    bottom: 0;
+}
+
+#htmlbar {
+    background-color: rgb(85, 138, 6);
+    width: 95%;
+}
+
+#cssbar {
+    background-color: rgb(85, 138, 6);
+    width: 87%;
+}
+
+#jsbar {
+    background-color: rgb(85, 138, 6);
+    width: 85%;
+}
+
+#reactbar {
+    background-color: rgb(85, 138, 6);
+    width: 90%;
+}
+
+#pbar {
+    width: 100%;
+    
+}
+
+#simg img {
+    width: 500px;
+    height: 500px;
+    /* object-fit: cover;
+    border-radius: 20px; */
+}
+
+#iconc {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0px;
+}
+
+.icon {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: rgb(127, 109, 88);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0px 10px;
+}
+
+.s {
+    color: black;
+    font-size: 22px;
+}
+
+.s:hover {
+    color: rgb(250, 238, 238);
+}
+
+.icon:hover {
+    background-image: linear-gradient(to bottom right, rgb(223, 207, 207), rgb(179, 179, 55), rgb(172, 122, 29), rgb(50, 50, 172));
+    animation: rotate 2s;
+}
+
+footer p{
+    margin: 50px 0px;
+    text-align: center;
+}
+
+#up-arrow{
+float: right;
+margin: -80px 10px 10px 0px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-track{
+    background-color: rgb(58, 53, 53);
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(30deg);
+    }
+    20%{
+        transform: rotate(-30deg);
+    }
+    20%{
+        transform: rotate(30deg);
+    }
+    80%{
+        transform: rotate(-30deg);
+    }
+    100%{
+        transform: rotate(30deg);
+    }
+}
